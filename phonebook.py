@@ -8,7 +8,14 @@ def add_contact():
     print("contact added")
 
 def search_contact():
-    pass
+    name = input("name for search: ")
+    found = False
+    for contact in contacts:
+        if contact["name"] == name:
+            print(f"{contact["name"]}: {contact["phone"]}")
+            found = True
+        if not found:
+            print("contact not found")
 
 def view_contacts():
     pass
