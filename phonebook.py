@@ -1,7 +1,11 @@
 contacts = []
 
 def add_contact():
-    pass
+    name = input("name: ")
+    Phone = input("phone number: ")
+    contact = {"name": name, "phone": Phone}
+    contacts.append(contact)
+    print("contact added")
 
 def search_contact():
     pass
