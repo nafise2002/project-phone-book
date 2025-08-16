@@ -18,7 +18,12 @@ def search_contact():
             print("contact not found")
 
 def view_contacts():
-    pass
+    if not contacts:
+        print("phone book is empty")
+    else:
+        print("---All Contacts")
+        for contact in contacts:
+            print(f"{contact["name"]}: {contact["phone"]}")
 
 def menu():
     while True:
